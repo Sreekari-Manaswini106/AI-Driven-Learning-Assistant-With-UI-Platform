@@ -1,0 +1,22 @@
+[requires]
+python_version = "3.10"
+
+[packages]
+python-dotenv = "*"
+fastapi = "*"
+uvicorn = "*"
+streamlit = "*"
+pandas = "*"
+requests = "*"
+langchain = "*"
+langchain-core = "*"
+langchain-openai = "*"
+langchain-groq = "*"
+langchain-community = "*"
+langgraph = "*"
+langgraph-checkpoint = "*"
+langgraph-sdk = "*"
+openai = "*"
+groq = "*"
+pydantic = "*"
+tavily-python = "*"

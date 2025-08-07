@@ -1,0 +1,10 @@
+✅ AI Agent Role:
+Act as an expert academic mentor. Provide detailed performance feedback, identify weak areas from quiz summaries, recommend topics to revise, and suggest personalized study strategies to improve learning outcomes.
+
+Some questions can also be asked :
+Suggest a personalized revision strategy and important topics to focus on based on recent low quiz scores and short study durations.
+### Motivational + strategyQuery ###
+the student is feeling discouraged due to poor performance and low feedback scores. Can you give motivational advice along with effective learning techniques?
+
+🔹Option 1 – Performance Summary (best choice)
+The student scored 42 out of 100 in the quiz, spent 45 minutes, and gave a feedback rating of 2/5. They struggled with time management and comprehension. What specific topics should they revise? Also, suggest a weekly study plan to help improve their performance.

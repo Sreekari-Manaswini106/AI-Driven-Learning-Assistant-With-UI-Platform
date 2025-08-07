@@ -1,0 +1,42 @@
+/* Beautiful bluish-pink gradient background */
+.stApp {
+    background: linear-gradient(135deg, #a1c4fd, #c2e9fb, #fcb3e2) !important;
+    color: #1f1f1f !important; /* Dark text for contrast */
+}
+
+/* Sidebar and widget tweaks */
+.css-1d391kg, .css-1v3fvcr {
+    background: rgba(255, 255, 255, 0.6);
+    color: #000;
+}
+
+/* Sidebar (Navigation Panel) */
+[data-testid="stSidebar"] {
+    background-color: #f0f0f0 !important;
+}
+[data-testid="stSidebar"] .css-1v0mbdj,
+[data-testid="stSidebar"] .css-1c7y2kd,
+[data-testid="stSidebar"] p {
+    color: black !important;
+}
+
+/* Text element styling */
+h1, h2, h3, h4, h5, h6, p {
+    color: #1f1f1f !important;
+}
+
+/* Button styles */
+.stButton > button {
+    background-color: #ff6f61 !important; /* coral */
+    color: white !important;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+/* Sidebar navigation label text (radio options) */
+[data-testid="stSidebar"] .css-1c7y2kd, /* container */
+[data-testid="stSidebar"] label,        /* radio labels */
+[data-testid="stSidebar"] span {        /* span text inside radio */
+    color: black !important;
+}
+

@@ -1,0 +1,32 @@
+# ✅ CORE DEPENDENCIES
+python-dotenv
+fastapi
+uvicorn
+streamlit
+pandas
+requests
+numpy
+jinja2
+
+# ✅ LANGCHAIN STACK
+langchain
+langchain-core
+langchain-openai
+langchain-groq
+langchain-community
+
+# ✅ LANGGRAPH AGENTIC AI
+langgraph
+langgraph-checkpoint
+langgraph-sdk
+
+# ✅ TAVILY TOOL (Web search tool)
+tavily-python  # Add this only if using Tavily
+
+# ✅ MODEL UTILITIES
+openai
+groq
+
+# ✅ OTHER REQUIRED
+pydantic
+typing-extensions
